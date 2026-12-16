@@ -166,19 +166,21 @@
             <div class="img-frame img-frame--right">
               <div class="img-frame__accent"></div>
               <div class="img-frame__image" style="border: 4px solid var(--white); border-radius: var(--radius-lg);">
-                <picture>
-                  <img
-                    src="assets/images/gerald-lynn-studio-portrait-789w.jpg"
-                    srcset="assets/images/gerald-lynn-studio-portrait-400w.jpg,
-                            assets/images/gerald-lynn-studio-portrait-789w.jpg"
-                    sizes="(max-width: 600px) 280px, 400px"
-                    alt="Portrait of author Gerald Lynn in a light collared shirt"
-                    width="789"
-                    height="1000"
-                    fetchpriority="high"
-                    style="aspect-ratio: 4/5; object-fit: cover; object-position: center top;"
-                  >
-                </picture>
+<picture>
+  <img
+    src="assets/images/gerald-lynn-studio-portrait-789w.jpg"
+    srcset="
+      assets/images/gerald-lynn-studio-portrait-400w.jpg 400w,
+      assets/images/gerald-lynn-studio-portrait-789w.jpg 789w
+    "
+    sizes="(max-width: 600px) 280px, 400px"
+    alt="Portrait of author Gerald Lynn in a light collared shirt"
+    width="789"
+    height="1000"
+    fetchpriority="high"
+    style="aspect-ratio: 4/5; object-fit: cover;"
+  >
+</picture>
               </div>
             </div>
           </div>
